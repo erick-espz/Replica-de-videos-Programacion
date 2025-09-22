@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\RegistroCiudades",
+    "\\RegistroCiudades\\CiudadesApa\\bin",
+    "\\RegistroCiudades\\CiudadesApa\\obj",
+    "\\RegistroCiudades\\CiudadesLibrary",
+    "\\RegistroCiudades\\CiudadesLibrary\\Dao",
+    "\\RegistroCiudades\\CiudadesLibrary\\Modelos",
+    "\\RegistroCiudades\\CiudadesLibrary\\Properties"
+  ],
+  "SelectedNode": "\\RegistroCiudades\\CiudadesLibrary\\Dao\\CiudadDao.cs",
+  "PreviewInSolutionExplorer": false
+}
